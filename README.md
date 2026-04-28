@@ -1,39 +1,64 @@
 # 👋 Olá, eu sou o Caio Soares
 
-🎓 Estudante em desenvolvimento  
-💻 Interessado em tecnologia, programação e suporte técnico  
-📍 Brasil  
+💻 Estudante de tecnologia | 🚀 Em evolução constante
+
+---
 
 ## 🚀 Sobre mim
 
-Atualmente estou estudando e buscando aprender mais sobre tecnologia e desenvolvimento. Tenho experiência com atividades práticas no ambiente de trabalho, como organização de dados em planilhas, coleta de informações e apoio em processos internos da empresa.
+Sou um estudante focado em aprender tecnologia na prática.
+Tenho experiência com organização de dados, suporte básico em TI e resolução de problemas no dia a dia.
 
-Gosto de aprender na prática, mexendo no computador, instalando programas, resolvendo problemas e testando novas ferramentas.
+Gosto de explorar sistemas, configurar PCs, testar jogos e entender como as coisas funcionam por trás.
 
-## 🛠️ Experiências
+---
 
-- Organização e preenchimento de planilhas
-- Coleta de dados usando notebook
-- Apoio em processos administrativos
-- Suporte básico em informática
-- Instalação de programas e configurações
+## 🛠️ Tecnologias e Ferramentas
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
+
+---
 
 ## 📚 Atualmente aprendendo
 
-- Lógica de programação
-- Git e GitHub
-- Organização de projetos
-- Ferramentas de tecnologia
+* 🧠 Lógica de programação
+* 🖥️ Git e GitHub
+* ⚙️ Organização de projetos
+* 💡 Conceitos de desenvolvimento
+
+---
+
+## 💼 Experiência
+
+* 📊 Organização e preenchimento de planilhas
+* 💻 Coleta de dados com notebook
+* 🔧 Suporte básico em informática
+* ⚙️ Configuração de sistemas e programas
+
+---
 
 ## 🎮 Interesses
 
-- Tecnologia
-- Jogos multiplayer
-- Jogos de terror
-- Hardware e desempenho de PC
+* 👾 Jogos multiplayer
+* 😱 Jogos de terror
+* 🖥️ Hardware
+* 🚀 Tecnologia em geral
+
+---
+
+## 📊 GitHub Stats
+
+![Caio GitHub stats](https://github-readme-stats.vercel.app/api?username=caio-soares7\&show_icons=true\&theme=dark)
+
+---
 
 ## 📫 Contato
 
-- GitHub: @caio-soares7
+* GitHub: https://github.com/caio-soares7
 
-⭐ Sempre buscando aprender e evoluir!
+---
+
+⭐ Sempre buscando evoluir!
